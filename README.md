@@ -45,8 +45,6 @@ Seven projects I built, each with the problem it tackles, what is inside and wha
 
 *Type a Chess.com username and get your year as a story.*
 
-<a href="https://chesswrapped-chi.vercel.app"><img src="assets/readme/project-64.jpg" alt="Landing page of 64, a chess recap app with the headline Your year. Your moves. Your story. and a 3D chessboard." width="100%"></a>
-
 | | |
 |---|---|
 | **Problem** | Chess.com publishes years of your games, but you never see your own year as a story. |
@@ -63,8 +61,6 @@ Seven projects I built, each with the problem it tackles, what is inside and wha
 ### 02 &nbsp; SAHAYA
 
 *Before we send help, make sure it can actually help.*
-
-<a href="https://sahaya-sigma.vercel.app"><img src="assets/readme/project-sahaya.jpg" alt="SAHAYA landing page: Calm under pressure. Precise when it matters. AI understands, rules verify, humans decide." width="100%"></a>
 
 | | |
 |---|---|
@@ -83,8 +79,6 @@ Seven projects I built, each with the problem it tackles, what is inside and wha
 
 *See more in every image.*
 
-<a href="https://astra-vue.vercel.app"><img src="assets/readme/project-astravue.jpg" alt="AstraVue landing page: Understand the story inside every image, with options to start with an image or browse NASA imagery." width="100%"></a>
-
 | | |
 |---|---|
 | **Problem** | NASA and Earth-observation images are striking, but it is hard to know what you are looking at without expert context. |
@@ -101,10 +95,6 @@ Seven projects I built, each with the problem it tackles, what is inside and wha
 <details>
 <summary><b>04 &nbsp; PYROTRACE</b> &nbsp;·&nbsp; Kerala fire data across changing satellite sensors</summary>
 
-<br>
-
-<a href="https://pyrotrace.vercel.app"><img src="assets/readme/project-pyrotrace.jpg" alt="PYROTRACE overview: One Earth. Four Sensors. A more honest fire record. Dark mission-control dashboard for Kerala fire data." width="100%"></a>
-
 | | |
 |---|---|
 | **Problem** | Fire detections come from different satellite sensors (MODIS and VIIRS), and their counts are not directly comparable. |
@@ -119,10 +109,6 @@ Seven projects I built, each with the problem it tackles, what is inside and wha
 
 <details>
 <summary><b>05 &nbsp; Kambar-Connect</b> &nbsp;·&nbsp; A bilingual bus guide for Kasaragod</summary>
-
-<br>
-
-<a href="https://kambar-connect.vercel.app"><img src="assets/readme/project-kambar.jpg" alt="Kambar-Connect home screen showing the next scheduled buses in both directions between New Bus Stand and Kambar." width="100%"></a>
 
 | | |
 |---|---|
@@ -140,10 +126,6 @@ Seven projects I built, each with the problem it tackles, what is inside and wha
 <details>
 <summary><b>06 &nbsp; PhantomDOM-lite</b> &nbsp;·&nbsp; Spot accessibility issues and dark patterns in a page</summary>
 
-<br>
-
-<a href="https://phantomdom-lite-eight.vercel.app"><img src="assets/readme/project-phantomdom.jpg" alt="PhantomDOM-lite: a sanitized preview of a sample checkout page with a Spirit Vision toggle and an empty findings panel." width="100%"></a>
-
 | | |
 |---|---|
 | **Problem** | Accessibility barriers and manipulative interface patterns are easy to miss when you only read a page's markup. |
@@ -159,8 +141,6 @@ Seven projects I built, each with the problem it tackles, what is inside and wha
 
 <details>
 <summary><b>07 &nbsp; Koode AI</b> &nbsp;·&nbsp; A Malayalam-first helper for notices and forms</summary>
-
-<br>
 
 | | |
 |---|---|
