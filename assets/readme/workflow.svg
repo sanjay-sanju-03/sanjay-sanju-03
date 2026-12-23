@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="wf-t wf-d">
+  <title id="wf-t">How I build: idea, understand, explore, design, build, test, improve, share</title>
+  <desc id="wf-d">A left-to-right path of eight steps: Idea, Understand the problem, Explore, Design, Build, Test, Improve, Share. A dashed line loops from Share back to Idea.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63E6FF"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace}
+    .flow{stroke-dasharray:6 8;animation:dash 2.4s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-28}}
+    @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+  </style>
+  <rect width="1200" height="270" rx="20" fill="#080B12"/>
+  <rect x="0.5" y="0.5" width="1199" height="269" rx="19.5" fill="none" stroke="#1d2740"/>
+
+  <!-- main path -->
+  <line x1="96" y1="92" x2="1104" y2="92" stroke="url(#line)" stroke-width="2" opacity="0.55"/>
+  <!-- feedback loop -->
+  <path class="flow" d="M1104 168 C1104 232 96 232 96 168" fill="none" stroke="#A78BFA" stroke-width="1.6" opacity="0.8"/>
+  <text x="600" y="252" class="mono" font-size="12" letter-spacing="2" fill="#A78BFA" text-anchor="middle">FEEDBACK STARTS THE NEXT LOOP</text>
+
+  <g class="sans" text-anchor="middle">
+    <g transform="translate(96 92)">
+      <circle r="22" fill="#101725" stroke="#63E6FF"/><text y="5" class="mono" font-size="13" fill="#63E6FF">01</text>
+      <text y="-40" font-size="17" font-weight="600" fill="#F5F7FA">Idea</text><text y="50" font-size="12.5" fill="#929BAA">a spark</text>
+    </g>
+    <g transform="translate(240 92)">
+      <circle r="22" fill="#101725" stroke="#63E6FF"/><text y="5" class="mono" font-size="13" fill="#63E6FF">02</text>
+      <text y="-40" font-size="17" font-weight="600" fill="#F5F7FA">Understand</text><text y="50" font-size="12.5" fill="#929BAA">the real problem</text>
+    </g>
+    <g transform="translate(384 92)">
+      <circle r="22" fill="#101725" stroke="#63E6FF"/><text y="5" class="mono" font-size="13" fill="#63E6FF">03</text>
+      <text y="-40" font-size="17" font-weight="600" fill="#F5F7FA">Explore</text><text y="50" font-size="12.5" fill="#929BAA">options and data</text>
+    </g>
+    <g transform="translate(528 92)">
+      <circle r="22" fill="#101725" stroke="#63E6FF"/><text y="5" class="mono" font-size="13" fill="#63E6FF">04</text>
+      <text y="-40" font-size="17" font-weight="600" fill="#F5F7FA">Design</text><text y="50" font-size="12.5" fill="#929BAA">the user first</text>
+    </g>
+    <g transform="translate(672 92)">
+      <circle r="22" fill="#101725" stroke="#A78BFA"/><text y="5" class="mono" font-size="13" fill="#A78BFA">05</text>
+      <text y="-40" font-size="17" font-weight="600" fill="#F5F7FA">Build</text><text y="50" font-size="12.5" fill="#929BAA">small, then more</text>
+    </g>
+    <g transform="translate(816 92)">
+      <circle r="22" fill="#101725" stroke="#A78BFA"/><text y="5" class="mono" font-size="13" fill="#A78BFA">06</text>
+      <text y="-40" font-size="17" font-weight="600" fill="#F5F7FA">Test</text><text y="50" font-size="12.5" fill="#929BAA">break it early</text>
+    </g>
+    <g transform="translate(960 92)">
+      <circle r="22" fill="#101725" stroke="#A78BFA"/><text y="5" class="mono" font-size="13" fill="#A78BFA">07</text>
+      <text y="-40" font-size="17" font-weight="600" fill="#F5F7FA">Improve</text><text y="50" font-size="12.5" fill="#929BAA">listen, then fix</text>
+    </g>
+    <g transform="translate(1104 92)">
+      <circle r="22" fill="#101725" stroke="#A78BFA"/><text y="5" class="mono" font-size="13" fill="#A78BFA">08</text>
+      <text y="-40" font-size="17" font-weight="600" fill="#F5F7FA">Share</text><text y="50" font-size="12.5" fill="#929BAA">ship and write it up</text>
+    </g>
+  </g>
+</svg>
